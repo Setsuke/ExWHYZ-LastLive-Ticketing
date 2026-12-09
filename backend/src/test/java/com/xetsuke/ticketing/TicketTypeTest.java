@@ -1,5 +1,6 @@
 package com.xetsuke.ticketing;
 
+import com.xetsuke.ticketing.domain.TicketType;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;

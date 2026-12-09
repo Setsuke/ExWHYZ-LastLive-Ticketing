@@ -1,4 +1,4 @@
-package com.xetsuke.ticketing;
+package com.xetsuke.ticketing.domain;
 
 public class TicketType {
     private final String name;
@@ -27,5 +27,21 @@ public class TicketType {
         this.description = description;
         this.capacity = capacity;
         this.priceInYen = priceInYen;
+    }
+
+    public int getCapacity() {
+        return capacity;
+    }
+
+    public String getName(){
+        return name;
+    }
+
+    public String getDescription(){
+        return description;
+    }
+
+    public int getPriceInYen(){
+        return priceInYen;
     }
 }
